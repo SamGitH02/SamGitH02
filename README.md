@@ -18,7 +18,7 @@
 
 ### `whoami`
 
-i'm an ai engineer who builds real-time ai systems — think event-driven pipelines, rag-grounded prompting, and backend integrations that hold up under async workloads and retries. i've worked on everything from live ai commentary generation to ml-based threat detection, and i like pulling apart messy problems and turning them into production-ready systems.
+i'm an AI engineer who builds real-time ai systems — think event-driven pipelines, rag-grounded prompting, and backend integrations that hold up under async workloads and retries. i've worked on everything from live ai commentary generation to ml-based threat detection, and i like pulling apart messy problems and turning them into production-ready systems.
 
 <!-- ============================================================ -->
 <!-- SECTION: ASCII mic (cricket commentary) -->
@@ -69,8 +69,8 @@ captions an uploaded image (blip), turns the caption into a short story (gpt-3.5
 
 | role | org | when |
 |---|---|---|
-| ai engineer 2 | light fury games | jul 2025 – present |
-| ai research intern | thales | jun 2024 – aug 2024 |
+| AI Engineer 2 | light fury games | jul 2025 – present |
+| AI Research intern | thales | jun 2024 – aug 2024 |
 
 <!-- ============================================================ -->
 <!-- SECTION: Toolkit -->
